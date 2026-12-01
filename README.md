@@ -1,4 +1,4 @@
-# Beyond Aggregate Performance: WDBC Prediction Stability
+# Beyond Aggregate Performance: Individual Prediction Stability
 
 **Version 1.1 — exploratory probability-position audit (23 November 2026)**
 
